@@ -1,0 +1,6 @@
+Group Name: KOOLAIDS
+Section: S4L
+
+Member 1: AGUINALDO, Alexis Danielle G.
+Member 2: RAMOS, Kyro Kristoffer P.
+Member 3: PANGA, Eric Conrad III V.
